@@ -40,13 +40,13 @@ Apex Legends External Cheat, ESP, Aimbot,Spoofer,Smart loot,  movement scripts, 
 - **Target Priority**: Prioritizes targets (closest, highest threat)
 - **X/Y Smoothing**: Separate smoothing for horizontal/vertical movement
 - **X/Y Recoil Control**: Adjusts recoil compensation per axis
-- **Dynamic FOV**: Auto-adjusts aim assist area
-- **FOV Show**: Visualizes the active FOV
-- **Dead Zone**: Ignores small movements near crosshair
-- **Dead Zone Show**: Displays dead zone size
-- **Jitter**: Adds subtle randomness to aim
+- **Dynamic FOV**: Auto-adjusts aim assist area.
+- **FOV Show**: Visualizes the active FOV.
+- **Dead Zone**: Ignores small movements near crosshair.
+- **Dead Zone Show**: Displays dead zone size.
+- **Jitter**: Adds subtle randomness to aim.
 - **Filters**: Target selection (visible only, knocked players)
-- **ADS-Only Mode**: Aimbot only activates while aiming down sights
+- **ADS-Only Mode**: Aimbot only activates while aiming down sights.
 
 ### Triggerbot
 - **Per-Weapon Profiles**: Custom settings for each weapon
