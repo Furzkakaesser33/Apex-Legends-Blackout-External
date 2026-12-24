@@ -31,15 +31,15 @@ Apex Legends External Cheat, ESP, Aimbot,Spoofer,Smart loot,  movement scripts, 
 
 ### Aimbot
 - **Weapon Profiles**: Separate settings for each weapon (e.g., Wingman, Flatline)
-- **Global Profile**: Unified settings for all weapons
-- **Aim Key**: Customizable activation key
-- **Modes**: Legit (smooth) or Rage 
-- **Aiming Type**: Linear or curved targeting
-- **Target Lock**: Locks onto targets while active
-- **Prediction**: Adjusts for moving targets
-- **Target Priority**: Prioritizes targets (closest, highest threat)
-- **X/Y Smoothing**: Separate smoothing for horizontal/vertical movement
-- **X/Y Recoil Control**: Adjusts recoil compensation per axis
+- **Global Profile**: Unified settings for all weapons.
+- **Aim Key**: Customizable activation key.
+- **Modes**: Legit (smooth) or Rage .
+- **Aiming Type**: Linear or curved targeting.
+- **Target Lock**: Locks onto targets while active.
+- **Prediction**: Adjusts for moving targets.
+- **Target Priority**: Prioritizes targets (closest, highest threat).
+- **X/Y Smoothing**: Separate smoothing for horizontal/vertical movement.
+- **X/Y Recoil Control**: Adjusts recoil compensation per axis.
 - **Dynamic FOV**: Auto-adjusts aim assist area.
 - **FOV Show**: Visualizes the active FOV.
 - **Dead Zone**: Ignores small movements near crosshair.
