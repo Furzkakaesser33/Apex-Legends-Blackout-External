@@ -49,14 +49,14 @@ Apex Legends External Cheat, ESP, Aimbot,Spoofer,Smart loot,  movement scripts, 
 - **ADS-Only Mode**: Aimbot only activates while aiming down sights.
 
 ### Triggerbot
-- **Per-Weapon Profiles**: Custom settings for each weapon
-- **First-Shot Delay**: Delay before first shot
-- **Between-Shots Delay**: Delay between consecutive shots
-- **Random Delay**: Randomizes shot timing
-- **Tap/Hold Fire**: Single-shot or hold-to-fire modes
-- **Prediction**: Accounts for target movement
-- **Maximum Distance**: Limits triggerbot range
-- **Trigger Key**: Custom activation key
+- **Per-Weapon Profiles**: Custom settings for each weapon.
+- **First-Shot Delay**: Delay before first shot.
+- **Between-Shots Delay**: Delay between consecutive shots.
+- **Random Delay**: Randomizes shot timing.
+- **Tap/Hold Fire**: Single-shot or hold-to-fire modes.
+- **Prediction**: Accounts for target movement.
+- **Maximum Distance**: Limits triggerbot range.
+- **Trigger Key**: Custom activation key.
 
 ### ESP (Players)
 - **Separate Settings**: Configurable for visible/hidden enemies
